@@ -13,7 +13,7 @@
 
 1. リポジトリをクローン
 ```bash
-git clone [https://github.com/2023stest/test]
+git clone https://github.com/2023stest/test
 ```
 
 2. `index.html`をブラウザで開く
